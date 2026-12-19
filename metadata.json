@@ -1,0 +1,6 @@
+{
+  "name": "SonoForge",
+  "description": "Forge audio procédurale hors ligne pour analyser et recréer voix et effets sonores de jeu vidéo par synthèse DSP locale.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

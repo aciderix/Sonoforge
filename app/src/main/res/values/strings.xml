@@ -1,0 +1,375 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SonoForge</string>
+    <string name="app_tagline">Forge audio procédurale hors ligne</string>
+
+    <!-- Navigation -->
+    <string name="nav_studio">Atelier</string>
+    <string name="nav_variations">Variantes</string>
+    <string name="nav_library">Bibliothèque</string>
+
+    <!-- Theme -->
+    <string name="cd_toggle_theme">Changer le thème d\'affichage</string>
+    <string name="theme_auto">Auto</string>
+    <string name="theme_light">Clair</string>
+    <string name="theme_dark">Sombre</string>
+
+    <!-- Empty Studio -->
+    <string name="studio_empty_title">Recréez n\'importe quel son à partir de zéro</string>
+    <string name="studio_empty_subtitle">Importez une voix, un cri ou un bruitage. SonoForge en extrait une recette mathématique pure pour générer des variantes infinies destinées à votre jeu vidéo.</string>
+    <string name="studio_empty_badge">100 % DSP local · Hors ligne · 0 octet audio conservé</string>
+    <string name="action_import_audio">Importer un son</string>
+    <string name="action_record_mic">Enregistrer au micro</string>
+    <string name="action_import_recipe">Importer une recette (.json)</string>
+    <string name="cd_studio_hero">Illustration d\'une onde sonore décomposée en cinq couches synthétiques</string>
+
+    <!-- Recording & Trimming -->
+    <string name="record_title">Capture micro rapide</string>
+    <string name="record_hint">Enregistrez une voix, un grognement ou un bruitage (max. 8 s).</string>
+    <string name="record_start">Démarrer</string>
+    <string name="record_stop_use">Arrêter et analyser</string>
+    <string name="record_cancel">Annuler</string>
+    <string name="record_elapsed">%1$.1f s / 8,0 s</string>
+    <string name="record_permission_denied">Autorisation microphone refusée. Vous pouvez toujours importer un fichier audio sans permission.</string>
+    <string name="record_error">Impossible d\'accéder au microphone sur cet appareil.</string>
+
+    <string name="trim_title">Choisir l\'extrait à analyser</string>
+    <string name="trim_subtitle">Isolez jusqu\'à 8 secondes pour une analyse rapide et précise.</string>
+    <string name="trim_range_label">Début %1$.2f s · Fin %2$.2f s · Durée %3$.2f s</string>
+    <string name="trim_preview">Écouter</string>
+    <string name="trim_stop">Stop</string>
+    <string name="trim_analyze">Analyser cet extrait</string>
+
+    <!-- Analysis -->
+    <string name="analyzing_title">Analyse DSP en cours…</string>
+    <string name="analyzing_step_decode">Préparation et normalisation du signal</string>
+    <string name="analyzing_step_pitch">Détection de la hauteur et du voisement</string>
+    <string name="analyzing_step_formants">Enveloppe spectrale 40 bandes et apériodicité</string>
+    <string name="analyzing_step_transients">Repérage des transitoires et textures</string>
+    <string name="analyzing_step_partials">Suivi des partiels et du corps grave</string>
+    <string name="analyzing_step_calibrate">Auto-calibrage des cinq couches</string>
+    <string name="analyzing_step_done">Synthèse prête</string>
+
+    <!-- Studio Header & Badges -->
+    <string name="badge_pure_synth">100 % synthétisé</string>
+    <string name="badge_similarity">%1$d %% fidélité</string>
+    <string name="action_save">Enregistrer</string>
+    <string name="action_saved">Enregistré</string>
+    <string name="action_more">Plus d\'options</string>
+    <string name="action_rename">Renommer</string>
+    <string name="action_export_wav">Exporter en WAV</string>
+    <string name="action_export_json">Exporter la recette (.json)</string>
+    <string name="action_new_sound">Analyser un autre son</string>
+    <string name="action_reset_params">Réinitialiser les réglages</string>
+    <string name="action_confirm">Valider</string>
+    <string name="action_cancel">Annuler</string>
+    <string name="action_close">Fermer</string>
+    <string name="action_delete">Supprimer</string>
+    <string name="action_duplicate">Dupliquer</string>
+    <string name="rename_dialog_title">Nommer la recette</string>
+    <string name="rename_field_label">Nom du son</string>
+
+    <!-- Similarity Dialog -->
+    <string name="similarity_dialog_title">Indice de ressemblance (%1$d %%)</string>
+    <string name="similarity_envelope">Enveloppe d\'énergie</string>
+    <string name="similarity_spectrum">Équilibre spectral</string>
+    <string name="similarity_pitch">Hauteur et voisement</string>
+    <string name="similarity_note">Ce son est recréé intégralement à partir d\'une enveloppe spectrale à 40 bandes, d\'impulsions à phase minimale et de bruit généré par graine aléatoire (aucun échantillon ni phase du fichier original n\'est conservé).</string>
+
+    <!-- Visualizer & Transport -->
+    <string name="viz_waveform">Onde</string>
+    <string name="viz_spectrum">Spectre</string>
+    <string name="source_synth">Synthèse</string>
+    <string name="source_original">Original</string>
+    <string name="source_original_unavailable">Source non conservée — recette seule</string>
+    <string name="legend_synth">Synthèse active</string>
+    <string name="legend_original">Original (session)</string>
+    <string name="cd_play">Lire le son</string>
+    <string name="cd_stop">Arrêter la lecture</string>
+    <string name="cd_loop">Activer ou désactiver la boucle</string>
+    <string name="cd_reroll_seed">Nouvelle graine aléatoire</string>
+    <string name="seed_label">Graine #%1$d</string>
+    <string name="duration_label">%1$.2f s</string>
+    <string name="synth_busy">Calcul…</string>
+
+    <!-- Studio Tabs -->
+    <string name="tab_essential">Essentiel</string>
+    <string name="tab_base">Base</string>
+    <string name="tab_forge">Forge</string>
+    <string name="tab_layers">Couches</string>
+    <string name="tab_dna">ADN</string>
+
+    <!-- Macros -->
+    <string name="presets_title">Transformations rapides</string>
+    <string name="preset_faithful">Fidèle</string>
+    <string name="preset_giant">Géant</string>
+    <string name="preset_creature">Créature</string>
+    <string name="preset_whisper">Chuchoté</string>
+    <string name="preset_robot">Robot / FM</string>
+    <string name="preset_metallic">Métallique</string>
+    <string name="preset_snappy">Sec / Nerveux</string>
+    <string name="preset_distant">Lointain</string>
+
+    <string name="macro_hint_reset">Touchez le titre d\'un curseur pour le remettre à zéro. Verrouillez avec le cadenas pour figer pendant la génération de variantes.</string>
+    <string name="macro_pitch">Hauteur</string>
+    <string name="macro_formant">Taille / Formants</string>
+    <string name="macro_speed">Vitesse / Durée</string>
+    <string name="macro_brightness">Brillance</string>
+    <string name="macro_roughness">Rugosité / Growl</string>
+    <string name="macro_breath_grain">Souffle / Grain</string>
+    <string name="macro_room">Espace / Pièce</string>
+    <string name="cd_lock_param">Verrouiller %1$s</string>
+    <string name="cd_unlock_param">Déverrouiller %1$s</string>
+    <string name="unit_semitones">%1$+.1f st</string>
+    <string name="unit_percent_signed">%1$+d %%</string>
+    <string name="unit_percent">%1$d %%</string>
+    <string name="unit_speed">%1$.2f×</string>
+    <string name="unit_ms">%1$d ms</string>
+    <string name="unit_hz">%1$d Hz</string>
+
+    <!-- 5 Layers -->
+    <string name="layer_vocal">Voix &amp; Formants</string>
+    <string name="layer_vocal_desc">Impulsions à phase minimale guidées sur 40 bandes spectrales</string>
+    <string name="layer_transients">Transitoires &amp; Impacts</string>
+    <string name="layer_transients_desc">Micro-enveloppe 2 ms pour attaques nettes, chocs et plosives</string>
+    <string name="layer_noise">Bruit &amp; Texture</string>
+    <string name="layer_noise_desc">Bruit gaussien et velours sculpté sur 40 bandes et 8 bandes d\'apériodicité</string>
+    <string name="layer_modal">Résonance &amp; Partiels</string>
+    <string name="layer_modal_desc">Partiels fins suivis dans le temps (cloches, verre, métal, lasers)</string>
+    <string name="layer_sub">Corps &amp; Graves</string>
+    <string name="layer_sub_desc">Sculpture du bas du spectre (&lt; 260 Hz) et saturation douce</string>
+    <string name="layer_level">Niveau</string>
+    <string name="param_inflection">Expressivité (inflexion)</string>
+    <string name="param_resonance">Clarté des formants</string>
+    <string name="param_sharpness">Piquant d\'attaque</string>
+    <string name="param_crackle">Densité de crépitement</string>
+    <string name="param_inharmonicity">Matériau (bois ↔ métal)</string>
+    <string name="param_fm">Modulation FM</string>
+    <string name="param_drive">Saturation / Punch</string>
+    <string name="cd_mute_layer">Couper la couche %1$s</string>
+    <string name="cd_unmute_layer">Activer la couche %1$s</string>
+
+    <!-- DNA Tab -->
+    <string name="dna_banner_title">Recette purement mathématique</string>
+    <string name="dna_banner_body">Poids de la recette (40 bandes Mel) : %1$.1f Ko · 0 octet d\'audio source conservé. Reproductible à l\'identique avec la graine #%2$d.</string>
+    <string name="dna_metric_frames">Trames</string>
+    <string name="dna_metric_voiced">Voisement</string>
+    <string name="dna_metric_f0">Hauteur médiane</string>
+    <string name="dna_metric_onsets">Impacts détectés</string>
+    <string name="dna_metric_partials">Partiels actifs</string>
+    <string name="dna_metric_centroid">Centre spectral</string>
+    <string name="dna_metric_none">Non voisé</string>
+    <string name="dna_chart_title">Trajectoires de formants (F1–F3) et hauteur (F0)</string>
+    <string name="dna_export_json">Exporter la recette JSON</string>
+    <string name="dna_copy_json">Copier le JSON</string>
+    <string name="dna_json_copied">Recette JSON copiée dans le presse-papiers.</string>
+
+    <!-- Categories -->
+    <string name="cat_all">Tous</string>
+    <string name="cat_favorites">Favoris</string>
+    <string name="cat_voice">Voix / Créature</string>
+    <string name="cat_impact">Impact / Percussion</string>
+    <string name="cat_metal">Métal / Résonance</string>
+    <string name="cat_foley">Bruitage / Foley</string>
+    <string name="cat_synth">UI / Synthé</string>
+    <string name="cat_hybrid">Hybride</string>
+
+    <!-- Variations Screen -->
+    <string name="variations_title">Générateur de variantes</string>
+    <string name="variations_empty_title">Aucune recette active</string>
+    <string name="variations_empty_body">Importez ou ouvrez d\'abord un son dans l\'Atelier pour générer un lot de variantes procédurales.</string>
+    <string name="variations_go_studio">Ouvrir l\'Atelier</string>
+    <string name="variations_intensity">Intensité de mutation</string>
+    <string name="intensity_subtle">Subtil</string>
+    <string name="intensity_moderate">Modéré</string>
+    <string name="intensity_extreme">Extrême</string>
+    <string name="variations_count">Nombre</string>
+    <string name="variations_ranges_toggle">Plages de mutation</string>
+    <string name="variations_locked_note">%1$d paramètre(s) verrouillé(s) dans l\'Atelier seront conservés.</string>
+    <string name="range_pitch">Hauteur (± demi-tons)</string>
+    <string name="range_formant">Formants / Taille (± %)</string>
+    <string name="range_speed">Vitesse (± %)</string>
+    <string name="range_brightness">Brillance (± %)</string>
+    <string name="range_roughness">Rugosité (± %)</string>
+    <string name="range_jitter">Décalage impacts (± ms)</string>
+    <string name="action_regenerate">Régénérer</string>
+    <string name="action_burst_test">Test rafale</string>
+    <string name="action_burst_stop">Arrêter rafale</string>
+    <string name="variation_pad_label">V%1$d</string>
+    <string name="variation_open_studio">Charger dans l\'Atelier</string>
+    <string name="variation_select_all">Tout cocher</string>
+    <string name="variation_selected_count">%1$d / %2$d sélectionnée(s)</string>
+    <string name="action_export_zip">Exporter (.zip)</string>
+    <string name="cd_select_variation">Sélectionner la variante %1$d pour l\'export</string>
+    <string name="cd_play_variation">Écouter la variante %1$d</string>
+
+    <!-- Library Screen -->
+    <string name="library_title">Bibliothèque locale</string>
+    <string name="library_subtitle">Recettes enregistrées uniquement sur cet appareil</string>
+    <string name="library_search_hint">Rechercher une recette…</string>
+    <string name="library_empty_title">Aucune recette enregistrée</string>
+    <string name="library_empty_body">Analysez un son dans l\'Atelier puis touchez Enregistrer pour constituer votre banque procédurale locale.</string>
+    <string name="library_no_match">Aucune recette ne correspond à ce filtre.</string>
+    <string name="library_card_meta">%1$.2f s · %2$.1f Ko · %3$d %%</string>
+    <string name="cd_favorite">Marquer en favori</string>
+    <string name="cd_unfavorite">Retirer des favoris</string>
+    <string name="cd_quick_play">Écouter rapidement %1$s</string>
+    <string name="cd_card_menu">Options pour %1$s</string>
+    <string name="cd_clear_search">Effacer la recherche</string>
+    <string name="delete_confirm_title">Supprimer la recette ?</string>
+    <string name="delete_confirm_body">La recette « %1$s » sera définitivement retirée de cet appareil.</string>
+
+    <!-- Forge / Procedural Tab -->
+    <string name="contour_original">Original</string>
+    <string name="contour_rise">Montant</string>
+    <string name="contour_fall">Descend.</string>
+    <string name="contour_arch">Arche</string>
+    <string name="contour_dip">Creux</string>
+    <string name="contour_robotic">Robot</string>
+    <string name="contour_tremble">Tremblé</string>
+
+    <string name="morph_mode_blend">Fusion</string>
+    <string name="morph_mode_attack">Attaque B</string>
+    <string name="morph_mode_cross">Croisement</string>
+
+    <string name="forge_driver_title">Pilote jeu temps réel</string>
+    <string name="forge_driver_desc">Un seul curseur pilote attaque, brillance, corps grave et rugosité sans modifier vos réglages de base.</string>
+    <string name="forge_driver_intensity">Intensité d\'action</string>
+    <string name="forge_driver_soft">Doux / Lointain</string>
+    <string name="forge_driver_hard">Fort / Brutal</string>
+
+    <string name="forge_segments_title">Structure Attaque / Corps / Queue</string>
+    <string name="forge_seg_attack">Échelle Attaque</string>
+    <string name="forge_seg_body">Échelle Corps</string>
+    <string name="forge_seg_tail">Échelle Queue</string>
+    <string name="forge_loop_body">Répétition du corps (ping-pong sans couture)</string>
+
+    <string name="forge_mutations_title">Mutations structurelles</string>
+    <string name="forge_contour_label">Réécriture du contour mélodique</string>
+    <string name="forge_contour_depth">Profondeur du contour</string>
+    <string name="forge_formant_drift">Dérive organique du timbre</string>
+    <string name="forge_time_warp">Variation rythmique interne</string>
+
+    <string name="forge_morph_title">Hybridation &amp; morphing de recettes</string>
+    <string name="forge_morph_desc">Fusionnez deux recettes de votre bibliothèque pour créer une nouvelle espèce purement mathématique.</string>
+    <string name="forge_morph_pick">Choisir une 2e recette…</string>
+    <string name="forge_morph_empty_hint">Enregistrez au moins une autre recette dans la Bibliothèque pour activer l\'hybridation.</string>
+    <string name="forge_morph_active">%1$s × %2$s</string>
+    <string name="forge_morph_mix">Dosage d\'hybridation</string>
+    <string name="forge_morph_change">Changer</string>
+    <string name="forge_morph_bake">Figer en recette</string>
+    <string name="forge_morph_dialog_title">Choisir la recette à hybrider</string>
+
+    <string name="forge_export_title">Pack moteur de jeu (.zip)</string>
+    <string name="forge_export_desc">Inclut la recette JSON, un lecteur procédural autonome Unity (C#), un lecteur Godot 4 (GDScript) et un guide d\'intégration.</string>
+    <string name="forge_export_action">Exporter le pack jeu (.zip)</string>
+
+    <!-- Event / Motif Sequencer -->
+    <string name="seq_title">Séquenceur de motifs</string>
+    <string name="seq_desc_one">1 événement détecté — répétez et transformez-le (ex. tac → tic-tac).</string>
+    <string name="seq_desc_many">%1$d événements détectés — réorganisez-les librement (ex. tic-tac).</string>
+    <string name="seq_preset_tic_tac">Tic-Tac</string>
+    <string name="seq_preset_double">Double</string>
+    <string name="seq_preset_gallop">Galop</string>
+    <string name="seq_preset_stutter">Saccadé</string>
+    <string name="seq_preset_mirror">Miroir</string>
+    <string name="seq_preset_chaos">Aléatoire</string>
+    <string name="seq_step_label">Pas %1$d / %2$d</string>
+    <string name="seq_rest">Pause</string>
+    <string name="seq_reverse">Inverser</string>
+    <string name="seq_delete_step">Supprimer ce pas</string>
+    <string name="seq_add_step">Ajouter un pas</string>
+    <string name="seq_event_label">Source du pas</string>
+    <string name="seq_step_pitch">Hauteur du pas</string>
+    <string name="seq_step_bright">Brillance (tic ↔ toc)</string>
+    <string name="seq_step_gain">Accent / Volume</string>
+    <string name="seq_step_gap">Pause après</string>
+    <string name="seq_step_dur">Durée du pas</string>
+    <string name="seq_step_prob">Probabilité</string>
+    <string name="seq_base_gap">Écart de base</string>
+    <string name="seq_swing">Swing</string>
+    <string name="seq_randomize">Variation par graine</string>
+    <string name="seq_preset_syllables">Syllabes</string>
+
+    <!-- Forge sub-sections -->
+    <string name="forge_sec_space">Espace</string>
+    <string name="forge_sec_rhythm">Rythme</string>
+    <string name="forge_sec_engine">Moteur</string>
+    <string name="forge_sec_mix">Mixage</string>
+
+    <!-- Spatial, Distance, Occlusion, Doppler, Horde -->
+    <string name="spatial_title">Distance, Lieu &amp; Occlusion</string>
+    <string name="spatial_desc">Simule l\'absorption par l\'air, la réverbération du décor et l\'étouffement derrière un mur.</string>
+    <string name="spatial_distance">Distance</string>
+    <string name="unit_meters">%1$d m</string>
+    <string name="spatial_occlusion">Derrière un mur / porte</string>
+    <string name="spatial_space_label">Environnement acoustique</string>
+    <string name="space_none">Direct</string>
+    <string name="space_open_air">Extérieur</string>
+    <string name="space_forest_street">Forêt / Rue</string>
+    <string name="space_small_room">Pièce</string>
+    <string name="space_hangar_bunker">Hangar</string>
+    <string name="space_tunnel_sewer">Tunnel</string>
+    <string name="space_underwater">Sous l\'eau</string>
+
+    <string name="doppler_title">Passage Doppler</string>
+    <string name="doppler_desc">Effet approche → passage → fuite (véhicules, projectiles, insectes).</string>
+    <string name="doppler_speed">Vitesse de passage</string>
+
+    <string name="horde_title">Horde / Meute / Chœur</string>
+    <string name="horde_desc">Empile plusieurs copies désynchronisées et déformées d\'une seule recette.</string>
+    <string name="horde_spread">Dispersion temps &amp; timbre</string>
+
+    <!-- Granular Cloud / Swarm / Debris / Wet Gore -->
+    <string name="cloud_title">Nuage / Débris / Essaim</string>
+    <string name="cloud_desc">Projette des micro-événements pour générer insectes, gravats, gore humide ou ambiances infinies.</string>
+    <string name="cloud_preset_swarm">Essaim</string>
+    <string name="cloud_preset_debris">Débris</string>
+    <string name="cloud_preset_wet_gore">Gore / Fluide</string>
+    <string name="cloud_preset_ambience">Ambiance</string>
+    <string name="cloud_duration">Durée du nuage</string>
+    <string name="cloud_density">Densité</string>
+    <string name="cloud_scatter">Dispersion (hauteur / sens)</string>
+    <string name="cloud_wetness">Viscosité humide / organique</string>
+    <string name="cloud_seamless">Boucle infinie sans couture</string>
+    <string name="unit_seconds">%1$.1f s</string>
+
+    <!-- Continuous RPM Engine Loop -->
+    <string name="rpm_title">Régime continu / Moteur (RPM)</string>
+    <string name="rpm_desc">Boucle continue pilotée par vitesse (véhicules, générateurs, bourdonnements, souffles).</string>
+    <string name="rpm_level">Régime / Vitesse</string>
+    <string name="rpm_duration">Durée de la boucle</string>
+
+    <!-- Multi-Recipe Scene Assembler -->
+    <string name="scene_title">Assembleur de scènes</string>
+    <string name="scene_desc">Empilez jusqu\'à 4 recettes synchronisées (ex. arme + détonation + douilles, explosion + débris, créature + mastication).</string>
+    <string name="scene_add_layer">Ajouter une couche…</string>
+    <string name="scene_dialog_title">Ajouter une recette à la scène</string>
+    <string name="scene_empty_hint">Enregistrez d\'autres recettes dans la Bibliothèque pour composer des scènes multi-couches.</string>
+    <string name="scene_layer_delay">Délai de départ</string>
+    <string name="scene_layer_gain">Volume</string>
+    <string name="scene_layer_pitch">Hauteur</string>
+    <string name="scene_layer_formant">Taille / Formants</string>
+    <string name="scene_remove_layer">Retirer cette couche</string>
+
+    <!-- Feedback & Errors -->
+    <string name="msg_saved_ok">Recette enregistrée localement.</string>
+    <string name="msg_exported_wav">Fichier WAV exporté avec succès.</string>
+    <string name="msg_exported_zip">Archive ZIP exportée (%1$d WAV + recette JSON).</string>
+    <string name="msg_exported_game_pack">Pack moteur de jeu exporté (.zip).</string>
+    <string name="msg_exported_json">Recette JSON exportée avec succès.</string>
+    <string name="msg_imported_json">Recette « %1$s » chargée.</string>
+    <string name="msg_morph_baked">Hybride figé en recette autonome.</string>
+    <string name="msg_duplicated">Recette dupliquée.</string>
+    <string name="msg_deleted">Recette supprimée.</string>
+    <string name="msg_loaded_variation">Variante V%1$d chargée dans l\'Atelier.</string>
+    <string name="msg_select_one_variation">Sélectionnez au moins une variante à exporter.</string>
+    <string name="err_decode_failed">Impossible de décoder ce fichier audio. Vérifiez qu\'il s\'agit d\'un format audio valide.</string>
+    <string name="err_too_short">Le son est trop court (minimum 0,05 s requis).</string>
+    <string name="err_too_quiet">Le son sélectionné est silencieux ou trop faible pour être analysé.</string>
+    <string name="err_export_failed">Échec de l\'exportation du fichier.</string>
+    <string name="err_invalid_json">Fichier JSON invalide ou incompatible avec SonoForge.</string>
+    <string name="err_load_patch">Impossible de charger cette recette.</string>
+    <string name="default_recorded_name">Capture micro</string>
+    <string name="default_imported_name">Son analysé</string>
+</resources>
